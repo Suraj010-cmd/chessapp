@@ -1,0 +1,6 @@
+com.openchess.test.app-jetified-core-1.7.0-0 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\1b37b790f150ee08aafa3b662ed9f586\transformed\jetified-core-1.7.0\res
+com.openchess.test.app-jetified-tracing-1.2.0-1 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\901d19310efbcc5bf0a3db26e33c2aab\transformed\jetified-tracing-1.2.0\res
+com.openchess.test.app-androidTest-2 C:\Users\Suraj\Documents\Chess\App Dev\OC\app\build\generated\res\resValues\androidTest\debug
+com.openchess.test.app-mergeDebugAndroidTestResources-3 C:\Users\Suraj\Documents\Chess\App Dev\OC\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.openchess.test.app-mergeDebugAndroidTestResources-4 C:\Users\Suraj\Documents\Chess\App Dev\OC\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.openchess.test.app-debugAndroidTest-5 C:\Users\Suraj\Documents\Chess\App Dev\OC\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

@@ -1,0 +1,5 @@
+<resources>
+  <color name="board_light">#EEEED2</color><color name="board_dark">#769656</color>
+  <color name="board_blue_light">#EAF1FF</color><color name="board_blue_dark">#5B7DBF</color>
+  <color name="board_gray_light">#F0F0F0</color><color name="board_gray_dark">#888888</color>
+</resources>

@@ -1,0 +1,9 @@
+<resources>
+  <string name="app_name">openchess</string>
+  <string name="tab_play">Play</string>
+  <string name="tab_analyze">Analyze</string>
+  <string name="tab_import">Import</string>
+  <string name="tab_openings">Openings</string>
+  <string name="tab_puzzles">Puzzles</string>
+  <string name="tab_settings">Settings</string>
+</resources>

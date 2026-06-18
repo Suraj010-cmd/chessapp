@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.openchess.app-mergeDebugResources-55:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Suraj\\.gradle\\caches\\9.0-milestone-1\\transforms\\8f5b9a4ad80cc878126dd5750c4e7d56\\transformed\\jetified-material3-release\\res\\values-v30\\values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

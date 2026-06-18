@@ -1,0 +1,60 @@
+com.openchess.app-dynamicanimation-1.1.0-0 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\0585095db4156e71a7f354d50881eb27\transformed\dynamicanimation-1.1.0\res
+com.openchess.app-jetified-annotation-experimental-1.4.1-1 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\0b0edb0a394c5905e3b5952510f8b406\transformed\jetified-annotation-experimental-1.4.1\res
+com.openchess.app-recyclerview-1.2.1-2 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\0f54df0c1df5279ac8449009d27080db\transformed\recyclerview-1.2.1\res
+com.openchess.app-transition-1.5.0-3 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\19982beac121913b7ecf88f7a5a2a641\transformed\transition-1.5.0\res
+com.openchess.app-jetified-material-icons-core-release-4 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\29811e31cec578e6dc76c7f6ddca5385\transformed\jetified-material-icons-core-release\res
+com.openchess.app-jetified-material-ripple-release-5 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\2bf3b2107debac373be126f2c9da4ebf\transformed\jetified-material-ripple-release\res
+com.openchess.app-jetified-lifecycle-viewmodel-release-6 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\2e4f56e6d189b4d65866b87789330610\transformed\jetified-lifecycle-viewmodel-release\res
+com.openchess.app-jetified-activity-compose-1.10.1-7 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\2ea9537e00e873b647333ebaeaa5a074\transformed\jetified-activity-compose-1.10.1\res
+com.openchess.app-jetified-ui-graphics-release-8 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\2f57f4cb3f97092a0f777fccc6eddc11\transformed\jetified-ui-graphics-release\res
+com.openchess.app-jetified-lifecycle-runtime-compose-release-9 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\3622577bb040a91f0c3fa44e07cf1d39\transformed\jetified-lifecycle-runtime-compose-release\res
+com.openchess.app-core-1.17.0-10 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\38c8f372898e90f1beaf5e2da45b21b8\transformed\core-1.17.0\res
+com.openchess.app-jetified-startup-runtime-1.2.0-11 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\39b9a8bd05b3ba6c251e3287bb01bce6\transformed\jetified-startup-runtime-1.2.0\res
+com.openchess.app-drawerlayout-1.1.1-12 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\3a34a1bf99b92505021f7653ee4c534c\transformed\drawerlayout-1.1.1\res
+com.openchess.app-jetified-datastore-release-13 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\4213b49cb93385e17ab0b65f96501d92\transformed\jetified-datastore-release\res
+com.openchess.app-jetified-savedstate-compose-release-14 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\4856859f02d641abb8e942c6cf3b41e6\transformed\jetified-savedstate-compose-release\res
+com.openchess.app-jetified-profileinstaller-1.4.0-15 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\4c46bc62b85f64ca05ac7860c05cd942\transformed\jetified-profileinstaller-1.4.0\res
+com.openchess.app-lifecycle-livedata-core-2.9.3-16 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\4d0c24a21679a2739793b8a848665b2d\transformed\lifecycle-livedata-core-2.9.3\res
+com.openchess.app-jetified-material-17 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\50ae79640b7ca2eead5d31f3253953e4\transformed\jetified-material\res
+com.openchess.app-jetified-graphics-shapes-release-18 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\591b2d09d0d13e2160713b0de1c0b82f\transformed\jetified-graphics-shapes-release\res
+com.openchess.app-jetified-viewpager2-1.0.0-19 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\5d6f5a8671bdaf6dcadc08ac80485f96\transformed\jetified-viewpager2-1.0.0\res
+com.openchess.app-jetified-lifecycle-livedata-core-ktx-2.9.3-20 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\5fe916d49e4fb6ce408a26949e0e5409\transformed\jetified-lifecycle-livedata-core-ktx-2.9.3\res
+com.openchess.app-lifecycle-livedata-2.9.3-21 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\621fe1552a2c030afd69da405021ac95\transformed\lifecycle-livedata-2.9.3\res
+com.openchess.app-jetified-lifecycle-runtime-release-22 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\63e01e68ac1b96c7872e88546029db32\transformed\jetified-lifecycle-runtime-release\res
+com.openchess.app-jetified-emoji2-1.4.0-23 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\6eca45d43e9d450a530cb5f5334b8567\transformed\jetified-emoji2-1.4.0\res
+com.openchess.app-jetified-customview-poolingcontainer-1.0.0-24 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\71b6b8b639c6e8ec674caf29b6def288\transformed\jetified-customview-poolingcontainer-1.0.0\res
+com.openchess.app-jetified-lifecycle-viewmodel-savedstate-release-25 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\7a22e522f9fc086c2198a3bb3c83e988\transformed\jetified-lifecycle-viewmodel-savedstate-release\res
+com.openchess.app-appcompat-1.7.1-26 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\8e6f0a3830a02e0d7abc51d57f1ef8af\transformed\appcompat-1.7.1\res
+com.openchess.app-jetified-material3-release-27 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\8f5b9a4ad80cc878126dd5750c4e7d56\transformed\jetified-material3-release\res
+com.openchess.app-jetified-tracing-1.2.0-28 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\901d19310efbcc5bf0a3db26e33c2aab\transformed\jetified-tracing-1.2.0\res
+com.openchess.app-jetified-graphics-path-1.0.1-29 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\92fe1eb3fdf6490a3ff8345d5de89ddc\transformed\jetified-graphics-path-1.0.1\res
+com.openchess.app-jetified-core-viewtree-1.0.0-30 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\954e053a07989c2b4c704968d580ef85\transformed\jetified-core-viewtree-1.0.0\res
+com.openchess.app-cardview-1.0.0-31 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\a7003148ea5aceb441e1434d6242148e\transformed\cardview-1.0.0\res
+com.openchess.app-jetified-foundation-release-32 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\a716cb07c071a4f8ab663c02449c2094\transformed\jetified-foundation-release\res
+com.openchess.app-core-runtime-2.2.0-33 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\ac00327a5f35c50279d943298e9cd10d\transformed\core-runtime-2.2.0\res
+com.openchess.app-jetified-savedstate-ktx-1.3.1-34 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\ad7952d34b17eceeb6f86b73358e8024\transformed\jetified-savedstate-ktx-1.3.1\res
+com.openchess.app-jetified-activity-1.10.1-35 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\aefb0c44dbdd45f6018697c68b74087b\transformed\jetified-activity-1.10.1\res
+com.openchess.app-jetified-emoji2-views-helper-1.4.0-36 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\af5a65768893065ed190119a64407e92\transformed\jetified-emoji2-views-helper-1.4.0\res
+com.openchess.app-coordinatorlayout-1.1.0-37 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\b678046a8dc3cec864ef754075508edb\transformed\coordinatorlayout-1.1.0\res
+com.openchess.app-constraintlayout-2.1.0-38 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\c3a029b762d1dea822daf9001f8d9868\transformed\constraintlayout-2.1.0\res
+com.openchess.app-jetified-appcompat-resources-1.7.1-39 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\c6cd107e40743feb38a9882ef0c55001\transformed\jetified-appcompat-resources-1.7.1\res
+com.openchess.app-jetified-material-icons-extended-release-40 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\c74be0f600fd671b07563e2b8dc40eee\transformed\jetified-material-icons-extended-release\res
+com.openchess.app-jetified-datastore-preferences-release-41 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\c9410a48e11c0c8b7f45b9ebac761991\transformed\jetified-datastore-preferences-release\res
+com.openchess.app-jetified-datastore-preferences-core-release-42 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\c9fb82b46eecfd89c95335feb01325c6\transformed\jetified-datastore-preferences-core-release\res
+com.openchess.app-jetified-lifecycle-viewmodel-compose-release-43 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\d24ebfde70d36e51646592c8d1036ce9\transformed\jetified-lifecycle-viewmodel-compose-release\res
+com.openchess.app-jetified-ui-release-44 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\dccff2b634169783e1dac69537ba003e\transformed\jetified-ui-release\res
+com.openchess.app-jetified-core-ktx-1.17.0-45 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\de71a2cd60e3aab4f93aaed23a029810\transformed\jetified-core-ktx-1.17.0\res
+com.openchess.app-jetified-savedstate-release-46 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\e36803324b87acb4d2fc758d9e3aa668\transformed\jetified-savedstate-release\res
+com.openchess.app-fragment-1.5.4-47 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\e4a942a395d5567426cd18bf2912fe69\transformed\fragment-1.5.4\res
+com.openchess.app-jetified-activity-ktx-1.10.1-48 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\e69a61c47284a6fddaeb8e48606dc828\transformed\jetified-activity-ktx-1.10.1\res
+com.openchess.app-jetified-lifecycle-process-2.9.3-49 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\ee812b5228b7d4d2c3363b2f677b9aa4\transformed\jetified-lifecycle-process-2.9.3\res
+com.openchess.app-material-1.13.0-50 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\f215e9016c59dfef03487ee785f65313\transformed\material-1.13.0\res
+com.openchess.app-jetified-datastore-core-release-51 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\f45f0955f9b23c4870ac09071ac5d69f\transformed\jetified-datastore-core-release\res
+com.openchess.app-jetified-lifecycle-viewmodel-ktx-2.9.3-52 C:\Users\Suraj\.gradle\caches\9.0-milestone-1\transforms\f4604e51f7438e9cc4b6242c22d4a4e1\transformed\jetified-lifecycle-viewmodel-ktx-2.9.3\res
+com.openchess.app-pngs-53 C:\Users\Suraj\Documents\Chess\App Dev\OC\app\build\generated\res\pngs\debug
+com.openchess.app-resValues-54 C:\Users\Suraj\Documents\Chess\App Dev\OC\app\build\generated\res\resValues\debug
+com.openchess.app-packageDebugResources-55 C:\Users\Suraj\Documents\Chess\App Dev\OC\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.openchess.app-packageDebugResources-56 C:\Users\Suraj\Documents\Chess\App Dev\OC\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.openchess.app-debug-57 C:\Users\Suraj\Documents\Chess\App Dev\OC\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.openchess.app-debug-58 C:\Users\Suraj\Documents\Chess\App Dev\OC\app\src\debug\res
+com.openchess.app-main-59 C:\Users\Suraj\Documents\Chess\App Dev\OC\app\src\main\res

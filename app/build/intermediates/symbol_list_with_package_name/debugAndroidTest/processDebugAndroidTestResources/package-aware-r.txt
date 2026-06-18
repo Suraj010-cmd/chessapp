@@ -1,0 +1,3 @@
+com.openchess.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme

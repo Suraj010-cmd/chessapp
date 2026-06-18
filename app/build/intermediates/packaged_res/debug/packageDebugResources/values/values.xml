@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="board_blue_dark">#5B7DBF</color>
+    <color name="board_blue_light">#EAF1FF</color>
+    <color name="board_dark">#769656</color>
+    <color name="board_gray_dark">#888888</color>
+    <color name="board_gray_light">#F0F0F0</color>
+    <color name="board_light">#EEEED2</color>
+    <color name="ic_launcher_background">#494979</color>
+    <string name="app_name">openchess</string>
+    <string name="tab_analyze">Analyze</string>
+    <string name="tab_import">Import</string>
+    <string name="tab_openings">Openings</string>
+    <string name="tab_play">Play</string>
+    <string name="tab_puzzles">Puzzles</string>
+    <string name="tab_settings">Settings</string>
+    <style name="Theme.OpenChess" parent="Theme.Material3.DayNight.NoActionBar"/>
+</resources>

@@ -1,0 +1,462 @@
+[
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_puzzle_wrong.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\puzzle_wrong.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_wk.png.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\wk.png"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_promote.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\promote.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_wood_bq.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_wood_bq.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_notify.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\notify.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_modern_wn.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_modern_wn.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_bq.png.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\bq.png"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_glass_bk.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_glass_bk.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_wood_wr.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_wood_wr.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_bb.png.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\bb.png"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_glass_br.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_glass_br.xml"
+    },
+    {
+        "merged": "com.openchess.app-debug-57:/drawable_br.png.flat",
+        "source": "com.openchess.app-main-59:/drawable/br.png"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_wood_wk.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_wood_wk.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_wr.png.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\wr.png"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_puzzle_correct.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\puzzle_correct.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_game_end.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\game_end.mp3"
+    },
+    {
+        "merged": "com.openchess.app-debug-57:/drawable_bb.png.flat",
+        "source": "com.openchess.app-main-59:/drawable/bb.png"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_game_draw.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\game_draw.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_wood_br.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_wood_br.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_br.png.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\br.png"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_wood_bk.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_wood_bk.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_bk.png.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\bk.png"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_lesson_pass.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\lesson_pass.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_incorrect.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\incorrect.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_glass_bb.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_glass_bb.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_wood_wb.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_wood_wb.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_scatter.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\scatter.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_illegal.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\illegal.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_undo_move.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\undo_move.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_castle.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\castle.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_game_lose.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\game_lose.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_wood_wp.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_wood_wp.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\mipmap-mdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_modern_wp.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_modern_wp.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_puzzle_correct_2.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\puzzle_correct_2.mp3"
+    },
+    {
+        "merged": "com.openchess.app-debug-57:/drawable_wr.png.flat",
+        "source": "com.openchess.app-main-59:/drawable/wr.png"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_glass_bq.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_glass_bq.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_move_opponent.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\move_opponent.mp3"
+    },
+    {
+        "merged": "com.openchess.app-debug-57:/drawable_bk.png.flat",
+        "source": "com.openchess.app-main-59:/drawable/bk.png"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_modern_wb.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_modern_wb.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_achievement.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\achievement.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_glass_wr.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_glass_wr.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_modern_br.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_modern_br.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_wn.png.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\wn.png"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_bp.png.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\bp.png"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_notification.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\notification.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_glass_bn.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_glass_bn.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_wq.png.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\wq.png"
+    },
+    {
+        "merged": "com.openchess.app-debug-57:/drawable_bq.png.flat",
+        "source": "com.openchess.app-main-59:/drawable/bq.png"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_event_start.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\event_start.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_glass_wp.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_glass_wp.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_move_self.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\move_self.mp3"
+    },
+    {
+        "merged": "com.openchess.app-debug-57:/drawable_bn.png.flat",
+        "source": "com.openchess.app-main-59:/drawable/bn.png"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_move_check.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\move_check.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_modern_wr.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_modern_wr.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\mipmap-xxhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_glass_wb.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_glass_wb.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_modern_wk.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_modern_wk.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_lesson_fail.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\lesson_fail.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\mipmap-xhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_bn.png.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\bn.png"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_wood_bn.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_wood_bn.xml"
+    },
+    {
+        "merged": "com.openchess.app-debug-57:/drawable_wp.png.flat",
+        "source": "com.openchess.app-main-59:/drawable/wp.png"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_event_end.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\event_end.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_premove.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\premove.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_shoutout.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\shoutout.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_modern_bb.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_modern_bb.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_modern_wq.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_modern_wq.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_tenseconds.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\tenseconds.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_drawoffer.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\drawoffer.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_decline.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\decline.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_modern_bp.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_modern_bp.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_glass_bp.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_glass_bp.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_wb.png.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\wb.png"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_modern_bn.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_modern_bn.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_capture.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\capture.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_openings.json.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\openings.json"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_glass_wn.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_glass_wn.xml"
+    },
+    {
+        "merged": "com.openchess.app-debug-57:/drawable_wq.png.flat",
+        "source": "com.openchess.app-main-59:/drawable/wq.png"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_game_win.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\game_win.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\mipmap-xxxhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.openchess.app-debug-57:/drawable_bp.png.flat",
+        "source": "com.openchess.app-main-59:/drawable/bp.png"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_wp.png.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\wp.png"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_glass_wq.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_glass_wq.xml"
+    },
+    {
+        "merged": "com.openchess.app-debug-57:/drawable_wn.png.flat",
+        "source": "com.openchess.app-main-59:/drawable/wn.png"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_game_start.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\game_start.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_modern_bq.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_modern_bq.xml"
+    },
+    {
+        "merged": "com.openchess.app-debug-57:/drawable_wb.png.flat",
+        "source": "com.openchess.app-main-59:/drawable/wb.png"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_game_win_long.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\game_win_long.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\mipmap-hdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_correct.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\correct.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_wood_wn.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_wood_wn.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.openchess.app-debug-57:/drawable_wk.png.flat",
+        "source": "com.openchess.app-main-59:/drawable/wk.png"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_glass_wk.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_glass_wk.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_click.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\click.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_game_lose_long.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\game_lose_long.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_wood_bb.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_wood_bb.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\raw_event_warning.mp3.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\raw\\event_warning.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_wood_wq.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_wood_wq.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_modern_bk.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_modern_bk.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\layout_play_fragment.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\layout\\play_fragment.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-debug-57:\\drawable_piece_wood_bp.xml.flat",
+        "source": "C:\\Users\\Suraj\\.gradle\\daemon\\9.0-milestone-1\\com.openchess.app-main-59:\\drawable\\piece_wood_bp.xml"
+    }
+]
